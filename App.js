@@ -1,14 +1,14 @@
 /**
  * File: App.js
  * Authors & Contributions:
- *   - Urel Pinnock: Root React Navigation stack, shared Theme Context provider, and FeedbackBanner integration
+ *   - Urel Pinnock/Orville baker : Root React Navigation stack, shared Theme Context provider, and FeedbackBanner integration
  * Description:
  *   Configures navigation across Welcome, Dashboard, Announcements, Announcement Details,
  *   Task Planner, Add/Edit Task, and Settings screens with consistent headers and dark/light theming.
  */
 
 import React from 'react';
-import { View, StyleSheet, StatusBar } from 'react-native';
+import { View, StyleSheet, StatusBar, Image } from 'react-native';
 import { NavigationContainer, DefaultTheme, DarkTheme } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 
@@ -69,8 +69,18 @@ function MainNavigator() {
             <Stack.Screen
               name="Dashboard"
               component={DashboardScreen}
-              options={{ title: 'Dashboard', headerBackVisible: false }}
+              options={{
+              title: 'Dashboard',
+              headerBackVisible: false,
+              headerLeft: () => (
+            <Image
+              source={require('./assets/ecc-logo.png')}
+              style={{ width: 28, height: 38, marginRight: 10 }}
+              resizeMode="contain"
             />
+          ),
+        }}
+        />
             <Stack.Screen
               name="Announcements"
               component={AnnouncementsScreen}

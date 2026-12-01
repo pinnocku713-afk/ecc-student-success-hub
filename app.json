@@ -10,7 +10,7 @@
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#075B2B"
+      "backgroundColor": "#FFFFFF"
     },
     "ios": {
       "supportsTablet": true
@@ -18,7 +18,7 @@
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#075B2B"
+        "backgroundColor": "#FDB21B"
       },
       "edgeToEdgeEnabled": true,
       "package": "com.ecc.studentsuccesshub",
@@ -29,6 +29,11 @@
     },
     "plugins": [
       "expo-font"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "660d3bd6-e151-44bc-b469-0de24b425bfe"
+      }
+    }
   }
 }
