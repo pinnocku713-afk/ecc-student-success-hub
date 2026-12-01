@@ -1,3 +1,13 @@
+
+/**
+ * File: screens/Announ
+ * Authors & Contributions:
+ *   -  Urel Pinnock/ Orville baker: Announcement details, search announcements
+ * Description:
+ *   allows you to search and view announcements in detail. 
+ */
+
+
 import React from 'react';
 import { View, Text, ScrollView, Pressable, StyleSheet } from 'react-native';
 import { formatDate } from '../data/tasks';

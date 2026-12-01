@@ -1,7 +1,7 @@
 /**
  * File: screens/SettingsScreen.js
  * Authors & Contributions:
- *   - Team Member: Settings screen UI, Dark Mode Switch, Notification permission control, and About section
+ *   -  Orville baker: Settings screen UI, Dark Mode Switch, Notification permission control, and About section
  * Description:
  *   Provides a dark-mode Switch backed by Context API & AsyncStorage, a notification-permission
  *   control with status check, and an About section for ECC Student Success Hub.

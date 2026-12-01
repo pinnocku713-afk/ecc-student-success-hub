@@ -1,3 +1,13 @@
+/**
+ * File: screens/Dashboard.js
+ * Authors & Contributions:
+ *   - Urel Pinnock: Summery of announcements and Task screen, open settings button, task counter
+ * Description:
+ *   Basically the Dashboard of the app.
+ */
+
+
+
 import React, { useState, useEffect, useCallback } from 'react';
 import { View, Text, ScrollView, Pressable, ActivityIndicator, StyleSheet } from 'react-native';
 import { useFocusEffect } from '@react-navigation/native';
